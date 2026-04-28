@@ -3,9 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Form</title>
 </head>
 <body>
-  
+<main>
+  <h1>Sign Up</h1>
+  <form>
+    <div>
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email">
+    </div>
+    <div>
+      <label for="password">Password</label>
+      <input id="password" type="password" name="password">
+    </div>
+    <div>
+      <label for="github">Github Username</label>
+      <input id="github" type="text" name="github">
+    </div>
+    <fieldset>
+    <legend>Choose your plan</legend>
+    <div>
+      <input id="enterprise" type="radio" name="plan" value="enterprise">
+      <label for="enterprise">Enterprise</label>
+    </div>
+    <div>
+      <input id="pro" type="radio" name="plan" value="pro">
+      <label for="pro">Pro</label>
+    </div>
+    <div>
+      <input id="free" type="radio" name="plan" value="free">
+      <label for="free">Free</label>
+    </div>
+  </fieldset>
+  <div>
+    <input id="remember" type="checkbox" name="remember">
+    <label for="remember">Remember Me</label>
+  </div>
+  <button type="submit">Submit</button>
+  </form>
+</main>
 </body>
 </html>
